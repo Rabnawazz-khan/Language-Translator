@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Language Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <h2>🌐 Language Translator</h2>
+      <p class="subtitle">Translate text instantly</p>
+
+      <textarea id="inputText" placeholder="Type text here..."></textarea>
+
+      <div class="controls">
+        <select id="fromLang">
+          <option value="en">English</option>
+          <option value="ur">Urdu</option>
+          <option value="hi">Hindi</option>
+          <option value="fr">French</option>
+        </select>
+
+        <button id="swapBtn">⇄</button>
+
+        <select id="toLang">
+          <option value="ur">Urdu</option>
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="fr">French</option>
+        </select>
+      </div>
+
+      <button id="translateBtn">Translate</button>
+
+      <textarea id="outputText" placeholder="Translation will appear here..." readonly></textarea>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
